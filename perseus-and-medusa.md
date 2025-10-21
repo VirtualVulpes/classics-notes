@@ -1,0 +1,75 @@
+---
+layout: default
+title: "Perseus and Medusa"
+---
+### Notes
+- compare Freud's and Cixous' interpretations of the Gorgon myth
+	- which is better? why?
+---
+### The Myths of Perseus
+- prophecy that Danae's father Acrisius will be killed by grandson
+	- Acrisius locks Danae in tower
+- Zeus impregnates Danae as shower of gold
+- Acrisius puts Danae and Perseus in chest and sends them to sea
+	- wash up on Seriphos, found by Dictys — brother of King Polydectes
+- Polydectes wants to marry Danae against her will
+- Polydectes sends Perceus on impossible mission for Gorgon's head
+- Perseus visits Graeae, who have one eye and tooth between them
+	- acquires cap of invisibility, winged sandals, and bag of Gorgon's head (no Pegasus)
+- Perseus beheads Medusa; Pegasus born from severed neck
+- Cassiopeia boasts of Andromeda's beauty; gods require sacrifice of Andromeda to Ceto
+	- Perseus saves Andromeda and marries her
+- Perseus uses Medusa's head to kill Polydectes
+- Perseus kills Acrisius by accident with discus
+---
+### Ovid's *Metamorphosis*
+- Publius Ovidius Naso (43 BCE - 17 CE)
+	- state of Ovid in Constanta, Romania
+- ##### Epic-like
+	- long poem focusing on events of the heroic age
+	- starts with account of the creation of the world
+	- story continues to Ovid's own time
+- ##### Episodic Structure
+	- unlike epics of Homer, Vergil, Lucan
+	- similar to Hesiodic *Catalogue of Women* (archaic) and Callimachus' *Aetia* (Hellenistic)
+- ##### Linked Episodes
+	- "unbroken strains"
+	- link from story of Bacchus' arrival in Greece to Perseus
+		- Acrisius rejects Bacchus and Perseus
+	- within tale of Perseus
+		- tales of Atlas and Andromeda
+		- Perseus tells story of Medusa's transformation
+- ##### Woman, Man, and Monster
+	- ###### Andromeda 
+		- objectified: beauty, fragility, unwillingness to speak
+		- a trophy like Medusa
+	- ###### Perseus
+		- "smitten by the sight of her beauty"
+		- swift and stealthy, has upper hand
+	- ###### (Ceto)
+		- huge, wild, aggressive — yet never has upper hand
+		- unintelligent — attacks Perseus' shadow
+		- Female
+	- ###### Medusa
+		- Neptune's victim — punished for Neptune's rape in Minerva's temple
+		- once beautiful, now horrific appearance
+---
+### Manilus' *Astronomica*
+- composed in time of transition from reign of Augustus (31 BCE - 14 CE) to that of Tiberius (14 CE - 37 CE)
+- didactic poem (same meter as epic) teaching about star signs, astrology
+- myth of Andromeda near end of poem
+	- similar to Vergil's didactic poem about farming, the *Georgics*, inclusion of the myth of Orpheus near its conclusion
+- ##### Woman, Man, and Monster
+	- ###### Andromeda
+		- chained (as enslaved person?)
+		- victim of Ceto
+		- body gentle and soft; emotionally stable
+	- ###### (Ceto)
+		- huge – covers entire see
+		- doesn’t attack shadow – more intelligent?
+		- female (mostly, but occasionally described with male terms)
+	- ###### Medusa
+		- like Andromeda, victim of Neptune
+	- ###### Relationships between them
+		- Andromeda “vanquishes” Perceus "vanquishes" Medusa
+---
